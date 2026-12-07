@@ -1,6 +1,6 @@
 public class Phone {
 
-    //atributos
+    //atributos de phone
     private String brand;
     private String model;
 
@@ -12,12 +12,12 @@ public class Phone {
     }
 
 
-    //metodos
+    //metodos no static
     public void showCallNumber(String callNumber) {
         System.out.println("Llamando a: " + callNumber);
     }
 
-    // getters
+    // getters para consultar modelo y marca y tener copntrol de informacion xD!!
     public String getBrand(){
         return brand;
     }
