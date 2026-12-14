@@ -18,8 +18,21 @@ public class Main {
         //implementacion de interfaces
          Smartphone mySecondSmartphone = new Smartphone("Samsung","flip8");
         System.out.println("Mi nuevo celular "+ mySecondSmartphone.getBrand() +" " + mySecondSmartphone.getModel() + " "+ "esta: ");
+        mySecondSmartphone.showCallNumber("+34567788");
          mySecondSmartphone.showClock();
          mySecondSmartphone.takePicture();
+
+
+        System.out.println("======================= jugar con la interfaz================");
+        //de una clase hija llamar a  una clase padre y utilizar su metodo
+         Phone phone1 = mySecondSmartphone;
+         phone1.showCallNumber("34456788");
+
+         Camera camara1 = mySecondSmartphone;
+         camara1.takePicture();
+
+         Clock clock1 = mySecondSmartphone;
+         clock1.showClock();
 
 
     }
