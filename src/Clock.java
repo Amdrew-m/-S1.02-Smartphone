@@ -1,4 +1,4 @@
 public interface Clock {
 
-    void showClock();
+    void ringAlarm();
 }
